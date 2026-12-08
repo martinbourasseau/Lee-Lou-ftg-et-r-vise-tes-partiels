@@ -67,6 +67,7 @@ export function useStore(onIncoming: (m: Msg) => void) {
         client.from('messages').select('*').order('created_at', { ascending: false }).limit(200),
       ])
       if (!alive) return
+      if (i.error || m.error) console.error('Supabase load failed', i.error ?? m.error)
       if (i.data) setItems(i.data as Item[])
       if (m.data) setMsgs((m.data as Msg[]).reverse())
       setReady(true)
