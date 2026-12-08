@@ -1,0 +1,31 @@
+/* Hallmark · custom direction (by request: cute, cats and hearts) · genre playful · app screen · signature: the J-countdown with the heart riding the progress bar */
+/* critique: soft cream paper, one strawberry signal, rounded Fredoka heads; the cats and hearts are the user's explicit ask */
+:root {
+  --paper: #fff4ee;
+  --paper-2: #ffe7df;
+  --card: #ffffff;
+  --ink: #3d2433;
+  --ink-soft: #7a5a6a;
+  --line: #f4d3d6;
+  --pink: #ff6f91;
+  --pink-deep: #d93f66;
+  --pink-soft: #ffb3c4;
+  --blush: #ff9fb4;
+  --mint: #bfeadb;
+  --mint-deep: #2f8f73;
+  --butter: #ffe08a;
+  --coffee: #8a5a3c;
+  --cat: #f4b98c;
+  --cat-alt: #d9cfc7;
+  --cat-ear: #ffc2cf;
+  --shadow: 0 1px 0 rgb(61 36 51 / 0.04), 0 10px 30px -12px rgb(217 63 102 / 0.22);
+
+  --font-display: 'Fredoka', 'Nunito', system-ui, sans-serif;
+  --font-body: 'Nunito', system-ui, sans-serif;
+
+  --r-sm: 10px;
+  --r-md: 18px;
+  --r-lg: 28px;
+  --wrap: 1120px;
+  --ease: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
